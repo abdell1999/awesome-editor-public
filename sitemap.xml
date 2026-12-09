@@ -45,4 +45,49 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://awesomeeditor.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesomeeditor.com/"/>
   </url>
+  <url>
+    <loc>https://awesomeeditor.com/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesomeeditor.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomeeditor.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesomeeditor.com/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://awesomeeditor.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://awesomeeditor.com/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://awesomeeditor.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://awesomeeditor.com/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesomeeditor.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomeeditor.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesomeeditor.com/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://awesomeeditor.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://awesomeeditor.com/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://awesomeeditor.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://awesomeeditor.com/fr/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesomeeditor.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomeeditor.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesomeeditor.com/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://awesomeeditor.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://awesomeeditor.com/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://awesomeeditor.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://awesomeeditor.com/de/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesomeeditor.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomeeditor.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesomeeditor.com/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://awesomeeditor.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://awesomeeditor.com/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://awesomeeditor.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://awesomeeditor.com/pt/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesomeeditor.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomeeditor.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesomeeditor.com/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://awesomeeditor.com/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://awesomeeditor.com/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://awesomeeditor.com/privacy/"/>
+  </url>
 </urlset>
