@@ -1,0 +1,98 @@
+# Awesome Editor License Agreement
+
+Version 1.0 — 8 December 2026
+
+Awesome Editor (the "Software") is licensed, not sold, by Abdellah Bukad-duh Rappani ("Licensor"). The Software is proprietary. It is not open source.
+
+By installing, copying or using the Software you ("Licensee") agree to this agreement. If you use the Software for an organization, you accept it on that organization's behalf and confirm you are authorized to do so. If you do not agree, do not install or use the Software.
+
+The Software comes in two editions under the same code: the free **Community License** (section 2) and paid **Commercial Licenses** (section 3). Both include every feature, DOCX import and export included.
+
+## 1. Definitions
+
+- **"Software"**: the npm packages published under the `@awesomeeditor` scope, their compiled code, type definitions, styles, documentation and any updates Licensor provides.
+- **"Application"**: one product, website or service, identified by its name, that includes the Software. Its staging, test and development environments count as the same Application.
+- **"Developer"**: a person who writes or changes code that uses the Software, in any period of twelve months.
+- **"Annual Revenue"**: the total gross revenue and funding (including investment and grants) of Licensee and its affiliates in the last twelve months.
+- **"End User"**: a person who uses an Application but does not develop it.
+
+## 2. Community License (free)
+
+2.1. **Who may use it.** Licensor grants you a free, non-exclusive, non-transferable, worldwide licence to use the Software if, and for as long as, at least one of these is true:
+
+  a) You are an individual using it for personal, non-commercial projects.
+  b) You use it for education, academic research, or teaching.
+  c) You use it to evaluate the Software, for up to 60 days per Application, without deploying it to production.
+  d) You use it in a project published under a licence approved by the Open Source Initiative, which is not part of a commercial product or service.
+  e) You are an organization with Annual Revenue below EUR 100,000 and no more than 3 Developers working with the Software.
+
+2.2. **What you may do.** Within 2.1 you may install the Software, include it in your Applications, and distribute it to End Users as part of those Applications, in compiled or bundled form.
+
+2.3. **When it ends.** When none of the conditions in 2.1 is true any more, the Community License ends for new use. You then have 30 days to buy a Commercial License or stop using the Software in production.
+
+2.4. **Support.** Community users receive no support obligation. Licensor may answer questions at its discretion.
+
+## 3. Commercial Licenses (paid)
+
+3.1. If your use is not covered by the Community License, contact Licensor at the address in section 12.4 to obtain a Commercial License. A Commercial License is granted when you buy one and receive an order confirmation or license key. Its scope (number of Applications, agency or client use, redistribution), term, price and support are those stated in the order.
+
+3.2. **Subscriptions.** During the paid term you may use the Software within your plan's scope and receive updates. If the subscription ends, the licence to use versions released during the paid term in Applications already in production continues, but you receive no further updates or support. New Applications or new Developers after the end require a renewed licence.
+
+3.3. **Perpetual and Founders licences** grant permanent use of the versions released up to the end of their update period, as stated in the order.
+
+3.4. Enterprise customers may sign a separate written agreement. If they do, it prevails over this one.
+
+## 4. Restrictions
+
+Unless a written agreement with Licensor allows it, you may not:
+
+  a) sell, sublicense, rent or distribute the Software on its own, or as part of a library, SDK, framework, template, theme, starter kit, website builder or other developer tool whose main value is the Software or its features;
+  b) use the Software to build a product that competes with it, such as a rich-text editor component offered to other developers;
+  c) remove or change copyright notices, license notices or license checks;
+  d) reverse engineer, decompile or disassemble the Software, except as far as applicable law allows despite this restriction;
+  e) publish the Software, or a modified copy of it, to a package registry or public repository;
+  f) give your license key to third parties outside your organization, or publish it.
+
+You may modify the compiled code for your own internal use; modified versions remain subject to this agreement.
+
+## 5. License keys and privacy
+
+The Software may check a license key offline, without contacting Licensor or any other server. The Software does not send telemetry, documents or content you edit to Licensor. Without a valid key it may show a notice in the browser console; it will not stop working because of a missing key.
+
+## 6. Ownership
+
+Licensor and its licensors keep all rights, title and interest in the Software, including all intellectual property rights. You keep all rights in your own content and documents. Any rights not expressly granted are reserved.
+
+## 7. Third-party components
+
+The Software includes open-source components that are licensed under their own terms. Those terms apply to those components and are listed in the notices shipped with the Software.
+
+## 8. Warranty
+
+8.1. **Community License:** the Software is provided "as is", without warranty of any kind, to the fullest extent the law allows.
+
+8.2. **Commercial Licenses:** Licensor warrants for 30 days after purchase that the Software substantially works as described in its documentation. Your only remedy for a breach of this warranty is, at Licensor's choice, a fix or a refund of the fees paid for the affected licence.
+
+8.3. Apart from 8.2, Licensor gives no warranty, express or implied, including merchantability, fitness for a particular purpose and non-infringement, to the fullest extent the law allows. Nothing in this agreement limits rights that consumers have under mandatory law.
+
+## 9. Limitation of liability
+
+To the fullest extent the law allows, Licensor is not liable for indirect, incidental, special or consequential damages, or for lost profits, revenue, data or business, however caused. Licensor's total liability under this agreement is limited to the fees you paid for the Software in the twelve months before the claim, or EUR 100 for Community users. These limits do not apply to liability that cannot be limited by law, such as for intent or gross negligence.
+
+## 10. Termination
+
+Licensor may end this agreement if you breach it and do not fix the breach within 30 days of written notice. When it ends you must stop using the Software and delete your copies, except that End Users of Applications you already distributed under a valid licence may keep using them. Sections 4, 6, 8, 9, 11 and 12 survive termination.
+
+## 11. Audit
+
+Once a year, on 30 days' written notice, Licensor may ask for a written statement confirming that your use complies with this agreement, for example your Annual Revenue band and number of Developers under the Community License.
+
+## 12. General
+
+12.1. This agreement is governed by the laws of Spain, excluding its conflict-of-law rules and the United Nations Convention on Contracts for the International Sale of Goods. The courts of Licensor's place of residence in Spain have jurisdiction, without affecting mandatory consumer rights.
+
+12.2. Licensor may publish new versions of this agreement. A new version applies to versions of the Software released after it is published; it does not change the terms of versions you already received.
+
+12.3. If a provision is unenforceable, the rest remains in force. Not enforcing a provision is not a waiver. You may not assign this agreement without Licensor's written consent, except to a successor of your whole business.
+
+12.4. Contact for licensing, purchases and notices: info@abdell.dev.
