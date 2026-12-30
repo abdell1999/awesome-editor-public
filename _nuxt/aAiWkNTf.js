@@ -1,1 +1,0 @@
-var E={note:{accent:"2563EB",fill:"EEF3FD"},tip:{accent:"16A34A",fill:"ECF8F0"},important:{accent:"7C3AED",fill:"F5EFFE"},warning:{accent:"D97706",fill:"FCF4EB"},caution:{accent:"DC2626",fill:"FCEEEE"}};export{E as C};
